@@ -1,16 +1,16 @@
 {
   "result": "pass",
-  "revision": "108d734a83e13baadc3613411da5a0563b9a0c90",
+  "revision": "80208b9e8fbbbb978195076141ff8c880c2f0fdf",
   "sourceDigests": {
     "app.js": "8f0fe25d14945f953aedf157478b787c1cd904f895b508d254bac9524ebcaba9",
     "oauth.js": "c73f6f6cb7017144daa9409a2f6bca9e5c8cd5b286d0aea2b083fc822326a3d3",
     "oauth.e2e.js": "cf96c53fe812889cfb003ba7938090740119ff55d2751acb531e2a8cb11c8c0b",
     "oauth.e2e-server.js": "7c8b0af49cdeda9890736a47bd2d1fb4dfe4c3e6e7ca32d81935b3e35e5d3c56",
     "schema.sql": "a39a9e14853afa7dfb3b714c204296d7068dccdccee45ad9f0a2a45cecdb4205",
-    "package.json": "99d61512bef1812f392bc482971ca0d0623469674e13ab3c8ea02be90f714c06"
+    "package.json": "756269746eebf13e56d81884ad378d96b9b9876fc8f95b13e427d7ee83e5327d"
   },
-  "runtime": "v22.23.1",
-  "sdk": "4.0.0",
+  "runtime": "v26.7.0",
+  "sdk": "4.0.0-rc.2",
   "database": "PostgreSQL",
   "issuer": "simulated OAuth fixture; not OFAuth certification",
   "concurrentProcessCount": 2,
@@ -30,7 +30,5 @@
     "rejected cached access token refreshes without new consent",
     "dashboard revocation immediately asks to connect before cached token expiry",
     "local disconnect fails closed and preserves upstream revocation retry"
-  ],
-  "demonstrated": "1b7b42f8cb7bd77a1c47fa6fe8d0880256baeae6",
-  "timing": "Tested as an uncommitted tree before the demonstrated code commit."
+  ]
 }
